@@ -1,6 +1,6 @@
-#include "ads.h"
-#include "config.h"
-#include "shared.h"
+#include "include/ads.h"
+#include "include/config.h"
+#include "include/shared.h"
 #include <chrono>
 #include <iostream>
 

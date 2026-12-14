@@ -7,11 +7,11 @@
 #include <iostream>
 #include <thread>
 
-#include "ads.h"
-#include "art.h"
-#include "config.h"
-#include "shared.h"
-#include "utils.h"
+#include "include/ads.h"
+#include "include/art.h"
+#include "include/config.h"
+#include "include/shared.h"
+#include "include/utils.h"
 
 #pragma comment(lib, "ws2_32.lib")
 

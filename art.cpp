@@ -1,9 +1,9 @@
-#include "art.h"
+#include "include/art.h"
 #include "DTrackSDK.hpp"
-#include "IpFinder.h"
-#include "config.h"
-#include "shared.h"
-#include "utils.h"
+#include "include/IpFinder.h"
+#include "include/config.h"
+#include "include/shared.h"
+#include "include/utils.h"
 #include <algorithm>
 #include <iostream>
 #include <string>

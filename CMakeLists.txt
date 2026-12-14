@@ -34,15 +34,15 @@ endif()
 add_executable(Art_to_ads
     ART_To_ADS.cpp
     IpFinder.cpp
-    IpFinder.h
+    include/IpFinder.h
     ads.cpp
-    ads.h
+    include/ads.h
     utils.cpp
-    utils.h
+    include/utils.h
     shared.cpp
-    shared.h
+    include/shared.h
     art.cpp
-    art.h
+    include/art.h
 )
 
 # --- Dépendances système ---
